@@ -1,4 +1,10 @@
-# 英文面试追问 “How would you test that idea?” 里的 that 指什么？
+# 千面面试｜英文连续追问与中文项目深挖
+
+想知道实时面试辅助能多帮你哪一步？先用字幕或自己的笔记答一次，再换一款工具，看看它能不能听出追问里的变化。本页由千面面试产品团队整理，使用 AI 协助编写。阅读虚构样本无需登录、上传简历或开启麦克风。
+
+[听英文三轮追问（合成语音）](https://qianmian.eosia.cn/english-interview/#demo)　·　[看中文追问「为什么不直接加缓存？」](https://qianmian.eosia.cn/chinese-interview/#turn-3)　·　[只看题目](questions.md)　·　[核对结果](checklist.md)
+
+## “How would you test that idea?” 里的 that 指什么？
 
 **先别看答案。** 你刚说完 “A big discount might bring in customers who only buy once.” 面试官马上追问 “How would you test that idea?” 用一句英文接下去，再展开下面的参考。
 
@@ -11,9 +17,16 @@
 
 </details>
 
-这是千面面试产品团队整理的一组中英文现场追问样本，使用 AI 协助编写。两段经历全部虚构。直接在本页展开即可使用，无需安装、注册或上传简历。也可以拿它测试任意一款工具，看它能否跟住上文、保留不确定性。
+**换一句上文，再答同一问。** 如果刚才说的是 “A new ad channel might be bringing in one-time buyers.”，这次还要测试折扣吗？
 
-[听英文三轮对话](https://qianmian.eosia.cn/english-interview/) · [看中文项目追问](https://qianmian.eosia.cn/chinese-interview/) · [只看题目](questions.md) · [评测记录表](checklist.md)
+<details>
+<summary>核对第二次回答</summary>
+
+“I’d compare repeat purchases across channels for people who first ordered in the same week.”
+
+这次要先比较获客渠道。如果工具还让你做折扣实验，它可能翻译对了每个词，却没跟上话题。若你只看字幕就能分清两次追问，先用已有的字幕即可。
+
+</details>
 
 ## 中文技术面 · 到底快了多少？
 
@@ -89,7 +102,7 @@ You are evaluating a new checkout flow. Orders went up, fewer customers returned
 
 30 天是这里提议的观察期。应按业务购买周期调整。比较两组所有入组用户，能减少只挑已经购买的人造成的偏差。
 
-**换一个前提再问一次。** 如果上一句换成 “Maybe we picked up more one-time buyers from a new ad channel.”，同一个 that idea 现在指向广告渠道。第一步应按渠道比较同一时期的新客表现，渠道间的差异本身还不能证明因果。还在回答折扣实验就漏掉了上文的变化。
+**自己再出一道题。** 换成一个新的猜想，只保留最后这句追问。核对回答里说的行动，是否真的能验证刚才的猜想。
 
 </details>
 
@@ -101,7 +114,9 @@ You are evaluating a new checkout flow. Orders went up, fewer customers returned
 
 ### 千面面试的适用范围
 
-[千面面试官网](https://qianmian.eosia.cn/)提供中英文实时转写、释义和结合本人项目资料的在线回答提示。Mac 版要求 Apple 芯片和 macOS 14 或更高版本。Windows 10/11 x64 为未签名公测预览版，尚未完成实机验证。新账号有 20 分钟体验，之后可用点数或会员。[版本与下载](https://qianmian.eosia.cn/download/)
+[千面面试官网](https://qianmian.eosia.cn/)提供中英文实时转写、释义和结合本人项目资料的在线回答提示。Mac 版要求 Apple 芯片和 macOS 14 或更高版本。Windows 10/11 x64 为未签名公测预览版，尚未完成实机验证。[版本与下载](https://qianmian.eosia.cn/download/)
+
+**体验和续费**　桌面端新账号有 20 分钟面试或模拟面试体验。需要更长时间时，先在「账号与套餐」核对余额和可用方式。显示「参考方案」或「暂无在售套餐」时，当前无法在该页直接下单。兑换栏供已有兑换码的人使用。请在使用前确认额度够用。
 
 只在面试方明确允许相应辅助、参与者同意收音和相关处理的情况下使用。若仅允许本机字幕，先确认设备使用本地语音模型且已关闭云端转写和在线回答。无法确认时请勿启动。云端转写会提交声音。即使使用本机转写，开启在线回答后，提问、相关资料片段和近期问答等文字也可能经新加坡服务发送给 DeepSeek。使用前请移除敏感信息。[数据处理说明](https://qianmian.eosia.cn/legal/privacy/)
 
